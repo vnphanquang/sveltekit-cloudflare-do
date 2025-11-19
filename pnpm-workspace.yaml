@@ -1,0 +1,10 @@
+packages:
+  - sveltekit
+  - worker
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - workerd
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - chokidar@4.0.3

@@ -1,0 +1,5 @@
+{
+  "name": "sveltekit-cloudflare-do",
+  "private": true,
+  "packageManager": "pnpm@10.22.0"
+}
